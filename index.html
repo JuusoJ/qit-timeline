@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Information Technology Timeline</title>
+  <meta
+    name="description"
+    content="A scientific interactive timeline of the history, present, and future of quantum information technology."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a
+    class="corner-logo"
+    href="https://www.jyu.fi/en/it/introduction/kvanttilaskennan-aakkoset"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Go to quantum computing ABC JYU homepage"
+  >
+    <img src="figures/Q_pollo.png" alt="Project logo" />
+  </a>
+  <!--<a class="corner-logo" href="#" aria-label="Quantum Information Technology Timeline home">
+    <img src="figures/pollo_blue.png" alt="Project logo" />
+  </a>-->
+
+  <header class="page-header">
+    <p class="eyebrow">Interactive Scientific Timeline</p>
+    <h1>Quantum Information Technology Timeline</h1>
+    <p class="subtitle">
+      This timeline shows how quantum information technology grew from three long traditions:
+      classical computing, quantum physics, and information theory. Follow the breakthroughs that transformed abstract quantum theory into real technologies with the power to reshape computing, communication, and security.
+    </p>
+    <!--<p class="subtitle">
+      A horizontal, scrollable overview of the conceptual, scientific, and technological
+      milestones that shaped quantum information technology — from classical computation
+      and early quantum theory to modern quantum networks, logical qubits, and
+      fault-tolerant futures.
+    </p>
+    <p class="subtitle">
+      This timeline traces how classical computing, quantum physics, and information theory
+      gradually came together to make quantum information technology possible.
+    </p>
+    <p class="subtitle">
+    Follow the breakthroughs that transformed abstract quantum theory into real technologies with the power to reshape computing, communication, and security.
+    </p>-->
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Timeline navigation controls">
+      <button id="scrollLeft" class="nav-btn" type="button" aria-label="Scroll left">←</button>
+      <button id="scrollRight" class="nav-btn" type="button" aria-label="Scroll right">→</button>
+    </section>
+
+    <section class="timeline-wrapper">
+      <div id="timelineScroll" class="timeline-scroll">
+        <div id="timelineStage" class="timeline-stage">
+          <div class="timeline-line"></div>
+          <div id="timelineSegments" class="timeline-segments"></div>
+          <div id="timelineEras" class="timeline-eras"></div>
+          <div id="timelineSeparators" class="timeline-separators"></div>
+          <div id="timelineEvents" class="timeline-events"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="legend" aria-label="Timeline eras legend">
+      <span class="legend-item">
+        <span class="legend-dot era-1"></span>
+        Classical Foundations & Early Computing
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot era-2"></span>
+        Early Quantum Mechanics & Theoretical Computing
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot era-3"></span>
+        Digital Computers & Early Quantum Applications
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot era-4"></span>
+        Internet Age & Early Quantum Computing
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot era-5"></span>
+         <!--The Modern Quantum Revolution-->
+         Contemporary Quantum Technologies
+      </span>
+      <span class="legend-item">
+        <span class="legend-dot era-6"></span>
+        The Future of Quantum Information Technology
+      </span>
+    </section>
+  </main>
+
+  <template id="eventTemplate">
+    <article class="event-card">
+      <div class="event-content">
+        <p class="event-date"></p>
+        <h3 class="event-title"></h3>
+        <p class="event-description"></p>
+
+        <div class="event-links">
+          <a class="event-read-more" href="#" target="_blank" rel="noopener noreferrer">
+            READ MORE
+          </a>
+          <a class="event-wikipedia" href="#" target="_blank" rel="noopener noreferrer">
+            WIKIPEDIA
+          </a>
+        </div>
+
+        <p class="event-era"></p>
+      </div>
+      <div class="event-marker"></div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
